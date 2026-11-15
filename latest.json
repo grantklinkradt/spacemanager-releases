@@ -1,7 +1,7 @@
 {
-  "version": "3.61.0",
-  "notes": "New: see whether each item will come back before you clean, explain any folder from Finder, clear chat app media by month, Simple mode, Shortcuts and Siri, and an optional weekly reminder.",
+  "version": "3.61.1",
+  "notes": "Chat app media now lists each month's biggest files and lets you clear single files, refreshes when you come back to it, and no longer lists a cache's index files as media.",
   "notes_url": "https://www.pangalin.com/space-manager/whats-new/",
   "download_url": "https://www.pangalin.com/download/space-manager/",
-  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.61.0.dmg"
+  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.61.1.dmg"
 }
