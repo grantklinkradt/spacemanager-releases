@@ -1,7 +1,7 @@
 {
-  "version": "3.59.0",
-  "notes": "New: an Audio plug-ins list, and the free-limit message now shows what your own scan found.",
+  "version": "3.60.1",
+  "notes": "Ask Kala gives clearer answers with numbers that add up, scans and refreshes are faster, and a stuck privileged helper can be repaired.",
   "notes_url": "https://www.pangalin.com/space-manager/whats-new/",
   "download_url": "https://www.pangalin.com/download/space-manager/",
-  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.59.0.dmg"
+  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.60.1.dmg"
 }
