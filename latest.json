@@ -1,7 +1,7 @@
 {
-  "version": "3.65.0",
-  "notes": "New: a monthly check-up, rare alerts and a menu bar badge keep an eye on your Mac all year, with new My Plan steps, App Health, Why is my Mac slow?, App updates and Shrink big videos.",
+  "version": "3.65.1",
+  "notes": "Fixed: a review with thousands of items, such as a big Trash, no longer freezes the app.",
   "notes_url": "https://www.pangalin.com/space-manager/whats-new/",
   "download_url": "https://www.pangalin.com/download/space-manager/",
-  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.65.0.dmg"
+  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.65.1.dmg"
 }
