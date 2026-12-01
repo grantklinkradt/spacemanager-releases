@@ -1,7 +1,7 @@
 {
-  "version": "3.64.0",
-  "notes": "Apps: the sort menu is right beside the search box and in View, the uninstall review and details sheets can be made larger, the details panel can be dragged wider, and each app shows what it says it does in its own words.",
+  "version": "3.65.0",
+  "notes": "New: a monthly check-up, rare alerts and a menu bar badge keep an eye on your Mac all year, with new My Plan steps, App Health, Why is my Mac slow?, App updates and Shrink big videos.",
   "notes_url": "https://www.pangalin.com/space-manager/whats-new/",
   "download_url": "https://www.pangalin.com/download/space-manager/",
-  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.64.0.dmg"
+  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.65.0.dmg"
 }
