@@ -1,7 +1,7 @@
 {
-  "version": "3.65.1",
-  "notes": "Fixed: a review with thousands of items, such as a big Trash, no longer freezes the app.",
+  "version": "3.66.0",
+  "notes": "New: Apps › Permissions shows which apps can use what, and can switch a permission off. Leftovers shows and resets what apps you've removed left behind, and App updates knows web apps, iPhone apps and apps that update themselves.",
   "notes_url": "https://www.pangalin.com/space-manager/whats-new/",
   "download_url": "https://www.pangalin.com/download/space-manager/",
-  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.65.1.dmg"
+  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.66.0.dmg"
 }
