@@ -1,7 +1,7 @@
 {
-  "version": "3.66.0",
-  "notes": "New: Apps › Permissions shows which apps can use what, and can switch a permission off. Leftovers shows and resets what apps you've removed left behind, and App updates knows web apps, iPhone apps and apps that update themselves.",
+  "version": "3.67.0",
+  "notes": "New: a drive scan finds copies of the same file and names the AI models on the drive, and a move checks first whether the drive already has what you're moving, so it isn't copied twice.",
   "notes_url": "https://www.pangalin.com/space-manager/whats-new/",
   "download_url": "https://www.pangalin.com/download/space-manager/",
-  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.66.0.dmg"
+  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.67.0.dmg"
 }
