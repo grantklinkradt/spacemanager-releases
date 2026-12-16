@@ -1,7 +1,7 @@
 {
-  "version": "3.67.0",
-  "notes": "New: a drive scan finds copies of the same file and names the AI models on the drive, and a move checks first whether the drive already has what you're moving, so it isn't copied twice.",
+  "version": "3.68.0",
+  "notes": "New: the menu bar icon stays after you quit and can come back at login if you turn that on, apps that are part of macOS can have their settings and caches reset, and the app looks for updates about once a day while it's open.",
   "notes_url": "https://www.pangalin.com/space-manager/whats-new/",
   "download_url": "https://www.pangalin.com/download/space-manager/",
-  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.67.0.dmg"
+  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.68.0.dmg"
 }
