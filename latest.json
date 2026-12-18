@@ -1,7 +1,7 @@
 {
-  "version": "3.68.0",
-  "notes": "New: the menu bar icon stays after you quit and can come back at login if you turn that on, apps that are part of macOS can have their settings and caches reset, and the app looks for updates about once a day while it's open.",
+  "version": "3.69.0",
+  "notes": "A 3-day free trial of everything replaces the free 5 GB. If you already use the app, your 3 days start when you first open this version, and after them scanning and seeing stay free. Also new: if you switch it on, the menu bar icon can offer to clear up after an app you drag to the Trash, and the Dashboard shows your SSD's health.",
   "notes_url": "https://www.pangalin.com/space-manager/whats-new/",
   "download_url": "https://www.pangalin.com/download/space-manager/",
-  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.68.0.dmg"
+  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.69.0.dmg"
 }
