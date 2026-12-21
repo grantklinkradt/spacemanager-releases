@@ -1,7 +1,7 @@
 {
-  "version": "3.69.0",
-  "notes": "A 3-day free trial of everything replaces the free 5 GB. If you already use the app, your 3 days start when you first open this version, and after them scanning and seeing stay free. Also new: if you switch it on, the menu bar icon can offer to clear up after an app you drag to the Trash, and the Dashboard shows your SSD's health.",
+  "version": "3.70.0",
+  "notes": "New: Pangalin Space Manager can compress the apps you installed yourself, so they take less space and open as before. The menu bar icon also keeps its number of app updates when you reopen the app, and asks macOS once to let it show notifications.",
   "notes_url": "https://www.pangalin.com/space-manager/whats-new/",
   "download_url": "https://www.pangalin.com/download/space-manager/",
-  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.69.0.dmg"
+  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.70.0.dmg"
 }
