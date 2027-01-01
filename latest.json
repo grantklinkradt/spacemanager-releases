@@ -1,7 +1,8 @@
 {
-  "version": "3.70.0",
-  "notes": "New: Pangalin Space Manager can compress the apps you installed yourself, so they take less space and open as before. The menu bar icon also keeps its number of app updates when you reopen the app, and asks macOS once to let it show notifications.",
+  "version": "3.71.0",
+  "notes": "A shorter sidebar, with pages as tabs. New: Update all installs the app updates it can download itself, after one confirm. Offload removes an app you rarely use and keeps its data. My Drive shows what was moved to your external drive. Clean-ups and moves are more reliable. It also contains security fixes, so please update.",
   "notes_url": "https://www.pangalin.com/space-manager/whats-new/",
   "download_url": "https://www.pangalin.com/download/space-manager/",
-  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.70.0.dmg"
+  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.71.0.dmg",
+  "archive_sha256": "a54ecbf559f18fe9d867785623dc9b06073aedf0d5aa80dc31d6db212e46e92d"
 }
