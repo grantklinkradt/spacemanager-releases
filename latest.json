@@ -1,8 +1,8 @@
 {
-  "version": "3.71.0",
-  "notes": "A shorter sidebar, with pages as tabs. New: Update all installs the app updates it can download itself, after one confirm. Offload removes an app you rarely use and keeps its data. My Drive shows what was moved to your external drive. Clean-ups and moves are more reliable. It also contains security fixes, so please update.",
+  "version": "3.72.0",
+  "notes": "New: a panel on the menu bar icon with your free space, what can go, app updates and your drive. Old Codex conversations no longer arrive ticked: you choose. Merge into one folder is free. Plus fixes for moves, updates and translations.",
   "notes_url": "https://www.pangalin.com/space-manager/whats-new/",
   "download_url": "https://www.pangalin.com/download/space-manager/",
-  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.71.0.dmg",
-  "archive_sha256": "a54ecbf559f18fe9d867785623dc9b06073aedf0d5aa80dc31d6db212e46e92d"
+  "archive_url": "https://www.pangalin.com/downloads/space-manager/SpaceManager-3.72.0.dmg",
+  "archive_sha256": "c6fd081133f07c0e41e2ba0edd0dfe7639efeb2ba97a15b632edc15881535c88"
 }
